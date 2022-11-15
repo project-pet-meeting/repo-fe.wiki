@@ -1,1 +1,2 @@
-Welcome to the repo-fe wiki!
+[Convention Rules
+](https://github.com/project-pet-meeting/repo-fe/wiki/Convention-Rule)
